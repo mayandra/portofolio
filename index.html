@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portofolio Mayandra Krisna Lazuardy Fanani. Pengembangan front-end, prototipe UI/UX, dan proyek sistem informasi.">
+  <meta name="theme-color" content="#f5f8fa">
+  <title>Mayandra Krisna · Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="site.js" defer></script>
+</head>
+<body id="atas">
+  <a class="skip" href="#main">Lewati navigasi</a>
+  <header class="site-header">
+    <div class="masthead measure">
+    <a class="wordmark" href="#atas" aria-label="Beranda Mayandra Krisna">Mayandra Krisna</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true"></span></button>
+    <nav id="site-nav" aria-label="Navigasi utama">
+      <a href="#atas">Home</a>
+      <a href="#tentang">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#proyek">Project</a>
+      <a href="#experience">Experience</a>
+      <a class="nav-contact" href="#kontak">Contact</a>
+    </nav>
+    </div>
+  </header>
+  
+<main id="main">
+  <section class="intro" aria-labelledby="site-title">
+    <div class="measure intro-layout">
+      <div class="intro-main">
+        <h1 id="site-title">Halo, saya <span>Mayandra Krisna.</span></h1>
+        <p class="intro-role">Front-end Development &amp; UI/UX</p>
+        <p class="intro-note">Mahasiswa Sistem Informasi UNESA yang membuat aplikasi web dan prototipe interaktif di Figma.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyek">Lihat proyek</a>
+          <a class="button button-secondary" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="assets/mayandra-profile.webp" alt="Foto profil Mayandra Krisna Lazuardy Fanani" width="700" height="933" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-white" id="tentang" aria-labelledby="about-title">
+    <div class="measure">
+    <div class="section-top" data-reveal><h2 id="about-title">Tentang saya</h2></div>
+    <div class="about-card" data-reveal>
+      <p>Saya Mayandra Krisna Lazuardy Fanani. Saya tertarik pada cara kebutuhan pengguna diterjemahkan menjadi fitur yang bisa langsung mereka pakai.</p>
+      <div class="education"><h3>Pendidikan</h3><p>Universitas Negeri Surabaya<br>S1 Sistem Informasi</p></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="measure">
+    <div class="section-top" data-reveal><h2 id="skills-title">Skills</h2></div>
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal><h3>Front-end</h3><p>HTML, CSS, JavaScript, React, Bootstrap, dan Tailwind CSS.</p></div>
+      <div class="skill-card" data-reveal><h3>Back-end dan basis data</h3><p>PHP, Laravel, SQL, Firebase, dan REST API.</p></div>
+      <div class="skill-card" data-reveal><h3>Desain dan kolaborasi</h3><p>Figma, wireframe, prototipe, dokumentasi use case, dan Git.</p></div>
+    </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="proyek" aria-labelledby="work-title">
+    <div class="measure">
+      <div class="section-top" data-reveal><h2 id="work-title">Proyek pilihan</h2></div>
+      <div class="project-grid">
+    <article class="project project-nov-rent" data-reveal>
+      <a href="proyek/nov-rent.html" class="project-link">
+        <div class="art art-nov"><img src="assets/nov-admin.webp" alt="Ringkasan operasional di dashboard admin NOV Rent" loading="lazy" decoding="async"></div><div class="project-copy">
+      <div class="project-labels"><p class="eyebrow">Pengembangan web</p></div>
+      <h3>NOV Rent</h3>
+      <p>Aplikasi sewa mobil dan dashboard operasional untuk admin.</p>
+      <span class="project-cta">Baca studi kasus</span>
+    </div>
+      </a>
+    </article>
+    <article class="project project-savena-petcare" data-reveal>
+      <a href="proyek/savena-petcare.html" class="project-link">
+        <div class="art art-savena"><img src="assets/savena-layanan.webp" alt="Pratinjau halaman layanan Savena Petcare" loading="lazy" decoding="async"></div><div class="project-copy">
+      <div class="project-labels"><p class="eyebrow">Analisis sistem</p><span class="project-status">Work in progress</span></div>
+      <h3>Savena Petcare</h3>
+      <p>Rancangan rekam medis digital dan layanan klinik hewan.</p>
+      <span class="project-cta">Baca studi kasus</span>
+    </div>
+      </a>
+    </article>
+    <article class="project project-pln-mobile" data-reveal>
+      <a href="proyek/pln-mobile.html" class="project-link">
+        <div class="art art-pln"><img src="assets/pln-pengaduan.webp" alt="Pemilihan kategori pengaduan" loading="lazy" decoding="async"><img src="assets/pln-reward.webp" alt="Halaman reward" loading="lazy" decoding="async"><img src="assets/pln-saldo.webp" alt="Halaman saldo" loading="lazy" decoding="async"></div><div class="project-copy">
+      <div class="project-labels"><p class="eyebrow">Prototipe UI/UX</p></div>
+      <h3>Redesain PLN Mobile</h3>
+      <p>Memperagakan navigasi antarlayar di Figma.</p>
+      <span class="project-cta">Baca studi kasus</span>
+    </div>
+      </a>
+    </article>
+    <article class="project project-i-love-you-tomorrow" data-reveal>
+      <a href="proyek/i-love-you-tomorrow.html" class="project-link">
+        <div class="art art-game"><img src="assets/ilyt-menu.webp" alt="Menu utama I Love You Tomorrow" loading="lazy" decoding="async"></div><div class="project-copy">
+      <div class="project-labels"><p class="eyebrow">Pengembangan game</p><span class="project-status">Versi 0.1 tersedia</span></div>
+      <h3>I Love You Tomorrow</h3>
+      <p>Visual novel romansa dan misteri dengan pilihan dialog dan cerita bercabang.</p>
+      <span class="project-cta">Baca studi kasus</span>
+    </div>
+      </a>
+    </article>
+    <article class="project project-seven-days-before-graduation" data-reveal>
+      <a href="proyek/seven-days-before-graduation.html" class="project-link">
+        <div class="art art-wip"><img src="assets/seven-days-wip.webp" alt="Ilustrasi Work in Progress dari CtrlC Games" loading="lazy" decoding="async"></div><div class="project-copy">
+      <div class="project-labels"><p class="eyebrow">Pengembangan game</p><span class="project-status">Work in progress</span></div>
+      <h3>Seven Days Before Graduation</h3>
+      <p>Game petualangan naratif tentang nostalgia masa SMA, pilihan, dan hubungan antarkarakter.</p>
+      <span class="project-cta">Baca studi kasus</span>
+    </div>
+      </a>
+    </article></div>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="measure">
+    <div class="section-top" data-reveal><h2 id="experience-title">Experience</h2></div>
+    <div class="experience-card" data-reveal>
+      <div>
+        <h3>Asah led by Dicoding</h3>
+        <p class="experience-meta">Studi independen AI Full-Stack Developer · Sejak Agustus 2026</p>
+        <p class="experience-detail">Saya belajar membangun antarmuka web dengan HTML, CSS, JavaScript, dan React. Saya juga mempelajari dasar back-end dan berlatih mengelola kode dengan Git dan GitHub.</p>
+        <p class="experience-detail">Di proyek capstone Savena Petcare, saya dan tim menerjemahkan hasil wawancara menjadi kebutuhan sistem dan use case untuk pencatatan serta pencarian riwayat pemeriksaan hewan.</p>
+      </div>
+      <details class="certificates"><summary>Sertifikat pilihan</summary>
+        <ul><li>Fundamental Aplikasi Web dengan React · Dicoding</li>
+        <li>Front-End Web untuk Pemula · Dicoding</li>
+        <li>Back-End Pemula dengan JavaScript · Dicoding</li>
+        <li>Gemini Certified Student · Google for Education</li>
+        <li>Cloud Essentials – Knowledge Badge Readiness Path (includes Labs) · AWS Training &amp; Certification</li></ul>
+      </details>
+    </div>
+    </div>
+  </section>
+</main>
+  <footer class="contact" id="kontak" aria-labelledby="contact-title">
+    <div class="measure contact-inner">
+      <div class="contact-intro"><h2 id="contact-title">Mari terhubung</h2>
+      <p>Terbuka untuk magang front-end atau pengembangan web mulai Januari 2027.</p></div>
+      <ul class="contact-links">
+        <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mayandralazuardy%40gmail.com" target="_blank" rel="noopener"><span class="contact-icon icon-envelope" aria-hidden="true"></span><span>mayandralazuardy@gmail.com</span></a></li><li><a href="https://www.linkedin.com/in/mayandra-krisna-lazuardy-fanani/"><span class="contact-icon icon-linkedin" aria-hidden="true"></span><span>LinkedIn</span></a></li><li><a href="https://github.com/mayandra"><span class="contact-icon icon-github" aria-hidden="true"></span><span>GitHub</span></a></li>
+      </ul>
+      <div class="credits"><span>Mayandra Krisna Lazuardy Fanani</span><a href="#atas">Kembali ke atas</a></div>
+    </div>
+  </footer>
+</body>
+</html>
